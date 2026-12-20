@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 240" width="932" height="240" role="img" aria-label="Maschinenhandel M. Ercetin – second hand - first class">
+
+  <defs>
+    <clipPath id="globe-clip-wb-col">
+      <circle cx="120" cy="120" r="60"/>
+    </clipPath>
+    <mask id="me-cutout-wb-col">
+      <rect x="0" y="0" width="240" height="240" fill="#ffffff"/>
+      <rect x="64" y="88" width="112" height="64" rx="3" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Geschlossener Zahnrad-Ring (360°, 16 Zähne) -->
+  <path d="M 205.48 110.56 L 223.77 113.06 L 223.77 126.94 L 205.48 129.44 L 202.59 143.99 L 218.52 153.30 L 213.21 166.12 L 195.36 161.43 L 187.12 173.77 L 198.28 188.47 L 188.47 198.28 L 173.77 187.12 L 161.43 195.36 L 166.12 213.21 L 153.30 218.52 L 143.99 202.59 L 129.44 205.48 L 126.94 223.77 L 113.06 223.77 L 110.56 205.48 L 96.01 202.59 L 86.70 218.52 L 73.88 213.21 L 78.57 195.36 L 66.23 187.12 L 51.53 198.28 L 41.72 188.47 L 52.88 173.77 L 44.64 161.43 L 26.79 166.12 L 21.48 153.30 L 37.41 143.99 L 34.52 129.44 L 16.23 126.94 L 16.23 113.06 L 34.52 110.56 L 37.41 96.01 L 21.48 86.70 L 26.79 73.88 L 44.64 78.57 L 52.88 66.23 L 41.72 51.53 L 51.53 41.72 L 66.23 52.88 L 78.57 44.64 L 73.88 26.79 L 86.70 21.48 L 96.01 37.41 L 110.56 34.52 L 113.06 16.23 L 126.94 16.23 L 129.44 34.52 L 143.99 37.41 L 153.30 21.48 L 166.12 26.79 L 161.43 44.64 L 173.77 52.88 L 188.47 41.72 L 198.28 51.53 L 187.12 66.23 L 195.36 78.57 L 213.21 73.88 L 218.52 86.70 L 202.59 96.01 Z M 191.00 120.00 A 71.00 71.00 0 1 0 49.00 120.00 A 71.00 71.00 0 1 0 191.00 120.00 Z" fill="#112a3e" fill-rule="evenodd"/>
+
+  <!-- Kugel-Globus-Gitter (Konzept 3) -->
+  <g clip-path="url(#globe-clip-wb-col)" mask="url(#me-cutout-wb-col)" fill="none" stroke="#5f7282" stroke-width="3.6" stroke-linecap="round">
+    <!-- Vertikaler Mittelmeridian -->
+    <line x1="120" y1="59" x2="120" y2="181"/>
+    <!-- Sphärische Seitenmeridiane (links & rechts, gleichmäßig gewölbt) -->
+    <path d="M 120 59 A 44 66 0 0 0 120 181"/>
+    <path d="M 120 59 A 44 66 0 0 1 120 181"/>
+    <!-- Breitengrad-Bögen oben & unten (echte Kugelprojektion) -->
+    <path d="M 66 80 Q 120 96 174 80"/>
+    <path d="M 66 160 Q 120 144 174 160"/>
+  </g>
+
+  <!-- Kreisrunder Globus-Außenring -->
+  <circle cx="120" cy="120" r="60" fill="none" stroke="#2a6e1d" stroke-width="4.4"/>
+
+  <!-- Geometrisches ME-Monogramm exakt im Stil von Konzept 3 (paralleler Diagonalschnitt) -->
+  <!-- M: linker Stamm, scharfes V, gerader diagonaler Aufstrich bis (129, 92) -->
+  <path d="M 71 148 V 92 H 84 L 100 122 L 117 92 H 129 L 100 140 L 84 112 V 148 Z" fill="#112a3e"/>
+  <!-- E: oberer Balken + unterer Stamm/Mittel-/Unterbalken mit exakt parallelem 8px-Diagonalschnitt -->
+  <path d="M 137 92 H 169 V 103 H 130.4 Z" fill="#2a6e1d"/>
+  <path d="M 123.4 114.5 H 166 V 125.5 H 132 V 137 H 169 V 148 H 120 V 120 Z" fill="#2a6e1d"/>
+
+  <text x="252" y="116" textLength="664" lengthAdjust="spacing" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="39" font-weight="800" fill="#112a3e">MASCHINENHANDEL M. ERCETIN</text>
+  <text x="254" y="158" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="0.2" fill="#2a6e1d">second hand - first class</text>
+</svg>

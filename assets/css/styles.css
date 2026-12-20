@@ -882,6 +882,12 @@ p:last-child {
   height: auto;
 }
 
+.brand-panel img.brand-panel-wordmark {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+}
+
 .brand-quote {
   margin: 0;
   font-family: var(--font-display);
