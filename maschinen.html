@@ -6,6 +6,9 @@
   <title>Maschinen | Gebrauchte Werkzeugmaschinen</title>
   <meta name="description" content="Aktuelle Angebote und bereits verkaufte gebrauchte Werkzeugmaschinen von Maschinenhandel M. Ercetin.">
   <link rel="icon" type="image/svg+xml" href="assets/img/logo-me.svg">
+  <link rel="preload" href="assets/fonts/pv-font-03.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/font-12.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -130,11 +133,11 @@
             <p>Eine Auswahl der Maschinen, die wir bereits erfolgreich verkauft und vermittelt haben.</p>
           </div>
 
-          <div class="sold-toolbar">
+          <search class="sold-toolbar">
             <label for="sold-search" class="sr-only">Verkaufte Maschinen durchsuchen</label>
             <input type="search" id="sold-search" class="sold-search" placeholder="Nach Hersteller oder Modell filtern …">
             <span data-sold-visible style="font-size: 0.9rem; color: var(--ink-muted);">51 von 51 Einträgen</span>
-          </div>
+          </search>
 
           <div class="sold-grid" data-sold-machines></div>
         </div>
@@ -193,7 +196,7 @@
 
   <div class="lang-status-toast" data-lang-toast role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/js/machines-data.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script defer src="assets/js/machines-data.js"></script>
+  <script defer src="assets/js/main.js"></script>
 </body>
 </html>

@@ -6,6 +6,9 @@
   <title>Home | Gebrauchte Werkzeugmaschinen</title>
   <meta name="description" content="Maschinenhandel M. Ercetin – An- und Verkauf, Vermittlung und weltweite Lieferung gebrauchter Werkzeugmaschinen für die Metallbearbeitung.">
   <link rel="icon" type="image/svg+xml" href="assets/img/logo-me.svg">
+  <link rel="preload" href="assets/fonts/pv-font-03.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/font-12.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -90,16 +93,16 @@
           <img src="assets/img/hero/h1.jpg" alt="Maschinenhandel M. Ercetin vor einem AXA CNC-Bearbeitungszentrum mit gefertigten Werkstücken in der Werkshalle" width="1920" height="1226" style="object-position: 50% 28%; --zoom-origin: 46% 42%;" fetchpriority="high">
         </figure>
         <figure class="hero-slide" data-caption="Colgar Ständer am Hallenkran" aria-hidden="true">
-          <img src="assets/img/hero/h2.jpg" alt="Demontage und Hallenkran-Verladung eines Colgar Maschinenständers in einer Werkshalle" width="1920" height="1441" style="--zoom-origin: 50% 54%;">
+          <img src="assets/img/hero/h2.jpg" fetchpriority="low" decoding="async" alt="Demontage und Hallenkran-Verladung eines Colgar Maschinenständers in einer Werkshalle" width="1920" height="1441" style="--zoom-origin: 50% 54%;">
         </figure>
         <figure class="hero-slide" data-caption="Überseeverpackung auf dem Tieflader" aria-hidden="true">
-          <img src="assets/img/hero/h3.jpg" alt="Exportverpackte Werkzeugmaschine in stabiler Holzkiste auf einem Schwerlast-Tieflader" width="1920" height="1414" style="--zoom-origin: 58% 46%;">
+          <img src="assets/img/hero/h3.jpg" fetchpriority="low" decoding="async" alt="Exportverpackte Werkzeugmaschine in stabiler Holzkiste auf einem Schwerlast-Tieflader" width="1920" height="1414" style="--zoom-origin: 58% 46%;">
         </figure>
         <figure class="hero-slide" data-caption="Schwerlast-Verladung vor der Halle" aria-hidden="true">
-          <img src="assets/img/hero/h4.jpg" alt="Große CNC-Werkzeugmaschine beim Schwerlast-Transport und der Verladung vor einer Industriehalle" width="1920" height="1170" style="--zoom-origin: 56% 62%;">
+          <img src="assets/img/hero/h4.jpg" fetchpriority="low" decoding="async" alt="Große CNC-Werkzeugmaschine beim Schwerlast-Transport und der Verladung vor einer Industriehalle" width="1920" height="1170" style="--zoom-origin: 56% 62%;">
         </figure>
         <figure class="hero-slide" data-caption="Studer S31 am Mobilkran" aria-hidden="true">
-          <img src="assets/img/hero/h5.jpg" alt="Verladung einer Studer S31 CNC-Schleifmaschine per Mobilkran vor einer Industriehalle" width="1920" height="1440" style="--zoom-origin: 60% 68%;">
+          <img src="assets/img/hero/h5.jpg" fetchpriority="low" decoding="async" alt="Verladung einer Studer S31 CNC-Schleifmaschine per Mobilkran vor einer Industriehalle" width="1920" height="1440" style="--zoom-origin: 60% 68%;">
         </figure>
 
         <div class="hero-top-scrim" aria-hidden="true"></div>
@@ -210,16 +213,14 @@
           <p>Ein Auszug aus den Bereichen, in denen wir regelmäßig Maschinen anbieten und suchen.</p>
         </div>
 
-        <table class="cat-table">
-          <tbody>
-            <tr><td><a href="maschinen.html?kategorie=Drehen"><span>Drehen</span><span class="cat-arrow">Angebote ansehen →</span></a></td></tr>
-            <tr><td><a href="maschinen.html?kategorie=Fr%C3%A4sen"><span>Fräsen</span><span class="cat-arrow">Angebote ansehen →</span></a></td></tr>
-            <tr><td><a href="maschinen.html"><span>Bohren</span><span class="cat-arrow">Angebote ansehen →</span></a></td></tr>
-            <tr><td><a href="maschinen.html"><span>Schleifen</span><span class="cat-arrow">Angebote ansehen →</span></a></td></tr>
-            <tr><td><a href="maschinen.html?kategorie=Hobeln%2C%20Sto%C3%9Fen%20%26%20R%C3%A4umen"><span>Hobeln, Stoßen &amp; Räumen</span><span class="cat-arrow">Angebote ansehen →</span></a></td></tr>
-            <tr><td><a href="maschinen.html?kategorie=Verzahnen"><span>Verzahnen</span><span class="cat-arrow">Angebote ansehen →</span></a></td></tr>
-          </tbody>
-        </table>
+        <ul class="cat-list">
+          <li><a href="maschinen.html?kategorie=Drehen"><span>Drehen</span><span class="cat-arrow">Angebote ansehen →</span></a></li>
+          <li><a href="maschinen.html?kategorie=Fr%C3%A4sen"><span>Fräsen</span><span class="cat-arrow">Angebote ansehen →</span></a></li>
+          <li><a href="maschinen.html"><span>Bohren</span><span class="cat-arrow">Angebote ansehen →</span></a></li>
+          <li><a href="maschinen.html"><span>Schleifen</span><span class="cat-arrow">Angebote ansehen →</span></a></li>
+          <li><a href="maschinen.html?kategorie=Hobeln%2C%20Sto%C3%9Fen%20%26%20R%C3%A4umen"><span>Hobeln, Stoßen &amp; Räumen</span><span class="cat-arrow">Angebote ansehen →</span></a></li>
+          <li><a href="maschinen.html?kategorie=Verzahnen"><span>Verzahnen</span><span class="cat-arrow">Angebote ansehen →</span></a></li>
+        </ul>
 
         <a class="btn btn-primary" href="maschinen.html">Maschinen ansehen</a>
       </div>
@@ -319,7 +320,7 @@
 
   <div class="lang-status-toast" data-lang-toast role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/js/machines-data.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script defer src="assets/js/machines-data.js"></script>
+  <script defer src="assets/js/main.js"></script>
 </body>
 </html>

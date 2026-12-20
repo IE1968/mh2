@@ -62,7 +62,7 @@
     }
 
     function renderLangs() {
-      list.innerHTML = "";
+      list.replaceChildren();
       DATA.languages.forEach((lang) => {
         const li = document.createElement("li");
         const opt = document.createElement("button");
@@ -280,7 +280,7 @@
 
     function renderFilters() {
       if (!filterWrap) return;
-      filterWrap.innerHTML = "";
+      filterWrap.replaceChildren();
       categories.forEach((cat) => {
         const btn = document.createElement("button");
         btn.type = "button";
@@ -302,7 +302,7 @@
           ? DATA.currentMachines
           : DATA.currentMachines.filter((m) => m.kategorie === activeCategory);
 
-      currentGrid.innerHTML = "";
+      currentGrid.replaceChildren();
       if (!list.length) {
         const empty = document.createElement("p");
         empty.textContent = `Derzeit sind in der Kategorie „${activeCategory}“ keine Angebote gelistet. Sprechen Sie uns gerne direkt an.`;
@@ -336,7 +336,7 @@
       const filtered = (DATA.soldMachines || []).filter((name) =>
         name.toLowerCase().includes(q)
       );
-      soldGrid.innerHTML = "";
+      soldGrid.replaceChildren();
       filtered.forEach((name) => {
         const article = document.createElement("article");
         article.className = "sold-card";
@@ -412,7 +412,7 @@
     if (msgField) msgField.value = machine.anfrageText;
 
     if (specBody) {
-      specBody.innerHTML = "";
+      specBody.replaceChildren();
       machine.specs.forEach(([label, val]) => {
         const tr = document.createElement("tr");
         tr.innerHTML = `<th scope="row">${escapeHtml(label)}</th><td>${escapeHtml(val)}</td>`;
@@ -436,7 +436,7 @@
         });
       }
 
-      thumbsWrap.innerHTML = "";
+      thumbsWrap.replaceChildren();
       machine.images.forEach((src, i) => {
         const btn = document.createElement("button");
         btn.type = "button";
@@ -492,7 +492,7 @@
       iframe.referrerPolicy = "no-referrer-when-downgrade";
       iframe.src =
         "https://maps.google.com/maps?q=Klompenweg%208,%2041363%20J%C3%BCchen&t=&z=14&ie=UTF8&iwloc=&output=embed";
-      wrap.innerHTML = "";
+      wrap.replaceChildren();
       wrap.appendChild(iframe);
     });
   }
