@@ -360,9 +360,9 @@ p:last-child {
 }
 
 .brand-sub {
-  font-size: 0.78rem;
-  color: var(--ink-muted);
-  font-weight: 500;
+  font-size: 0.82rem;
+  color: var(--green-700);
+  font-weight: 600;
 }
 
 .header-actions {
